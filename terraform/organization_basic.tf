@@ -1,5 +1,5 @@
 module "repositories" {
-  source = "github.com/bitterbridge/terraform-modules//terraform/modules/repositories?ref=v0.0.821"
+  source = "github.com/bitterbridge/terraform-modules//terraform/modules/repositories?ref=v0.0.825"
 
   organization_name = "bitterbridge"
 }
